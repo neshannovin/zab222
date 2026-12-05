@@ -1,0 +1,24 @@
+{
+ "schema": "shavix-series-catalog-1",
+ "updated": "2026-12-05",
+ "series": [
+  {
+   "id": "big-bang-theory-s05",
+   "title_en": "The Big Bang Theory",
+   "title_fa": "تئوری بیگ بنگ",
+   "season": 5,
+   "episode_label": "فصل ۵ • قسمت ۱ — The Skank Reflex Analysis",
+   "description_fa": "چهار دانشمند نابغه و همسایه بازیگرشان؛ شوخ، سریع و پر از اصطلاحات روزمره و علمی آمریکایی. ۲۰ کلیپ حدوداً یک‌دقیقه‌ای از یک قسمت کامل.",
+   "level": "B1–B2",
+   "accent": "American",
+   "genre_fa": "کمدی موقعیت",
+   "color": "#B8283B",
+   "color2": "#1B2A4A",
+   "index": "https://media.shavix.xyz/series/big-bang-theory/season-5/index.json",
+   "data": "https://media.shavix.xyz/series/big-bang-theory/season-5/Data_and_Guide/data/all_clips.json",
+   "asset_index": "assets/series/big-bang-theory-s05/index.json",
+   "asset_data": "assets/series/big-bang-theory-s05/all_clips.json",
+   "poster": "https://media.shavix.xyz/series/big-bang-theory/season-5/clip_03/clip_03_thumbnail.jpg"
+  }
+ ]
+}
